@@ -1,0 +1,54 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+header {
+    background: #333;
+    color: white;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.oculto {
+    display: none;
+}
+
+#mensaje-error {
+    color: red;
+}
+
+
+#contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.tarjeta {
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 100%; /* Tamaño para móviles */
+    background: #f9f9f9;
+}
+
+
+@media (min-width: 600px) {
+    .tarjeta {
+        width: 30%; 
+    }
+}
